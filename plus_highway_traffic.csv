@@ -54935,3 +54935,27 @@ timestamp,day_of_week,city,direction,current_speed,free_flow_speed,speed_ratio,t
 2026-12-07 18:01:03,Monday,Penang (Juru),SB,33,100,0.33,Heavy
 2026-12-07 18:01:03,Monday,Alor Setar,NB,65,65,1.0,Free
 2026-12-07 18:01:03,Monday,Alor Setar,SB,59,59,1.0,Free
+2026-12-07 18:16:02,Monday,Johor Bahru (Skudai),NB,50,89,0.562,Heavy
+2026-12-07 18:16:02,Monday,Johor Bahru (Skudai),SB,40,56,0.714,Light
+2026-12-07 18:16:02,Monday,Ayer Hitam,NB,48,64,0.75,Light
+2026-12-07 18:16:02,Monday,Ayer Hitam,SB,48,64,0.75,Light
+2026-12-07 18:16:02,Monday,Pagoh,NB,56,74,0.757,Light
+2026-12-07 18:16:02,Monday,Pagoh,SB,56,74,0.757,Light
+2026-12-07 18:16:02,Monday,Melaka (Ayer Keroh),NB,114,114,1.0,Free
+2026-12-07 18:16:02,Monday,Melaka (Ayer Keroh),SB,53,61,0.869,Free
+2026-12-07 18:16:02,Monday,Seremban,NB,45,62,0.726,Light
+2026-12-07 18:16:02,Monday,Seremban,SB,45,62,0.726,Light
+2026-12-07 18:16:02,Monday,Nilai,NB,116,116,1.0,Free
+2026-12-07 18:16:02,Monday,Nilai,SB,116,116,1.0,Free
+2026-12-07 18:16:02,Monday,Kuala Lumpur (Sungai Besi),NB,57,80,0.713,Light
+2026-12-07 18:16:02,Monday,Kuala Lumpur (Sungai Besi),SB,54,107,0.505,Heavy
+2026-12-07 18:16:02,Monday,Rawang,NB,113,113,1.0,Free
+2026-12-07 18:16:02,Monday,Rawang,SB,113,113,1.0,Free
+2026-12-07 18:16:02,Monday,Tapah,NB,69,69,1.0,Free
+2026-12-07 18:16:02,Monday,Tapah,SB,69,69,1.0,Free
+2026-12-07 18:16:02,Monday,Ipoh,NB,73,92,0.793,Light
+2026-12-07 18:16:02,Monday,Ipoh,SB,73,92,0.793,Light
+2026-12-07 18:16:02,Monday,Penang (Juru),NB,29,101,0.287,Standstill
+2026-12-07 18:16:02,Monday,Penang (Juru),SB,29,101,0.287,Standstill
+2026-12-07 18:16:02,Monday,Alor Setar,NB,65,65,1.0,Free
+2026-12-07 18:16:02,Monday,Alor Setar,SB,59,59,1.0,Free
